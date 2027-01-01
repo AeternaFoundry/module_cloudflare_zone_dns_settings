@@ -24,8 +24,9 @@ EOT
     }))
     multi_provider = optional(bool)
     nameservers = optional(object({
-      ns_set = optional(number)
-      type   = optional(string)
+      nameserver_set_id = optional(string)
+      ns_set            = optional(number)
+      type              = string
     }))
     ns_ttl              = optional(number)
     secondary_overrides = optional(bool)
